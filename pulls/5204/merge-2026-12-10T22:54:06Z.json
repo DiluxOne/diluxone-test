@@ -1,0 +1,10 @@
+{
+  "kind": "merge-decision",
+  "pull_request": 5204,
+  "decided": "policy",
+  "rule": "policy/autonomy.yml#lanes.human-issue.merge",
+  "head": "4a078f15e8ecd3e888a9eb1a733d9056b4d7aa85",
+  "policy": "DiluxOne/.github@338432fba1d0abeb9afebde7300d0f1fd44517ae",
+  "at": "2026-12-10T22:54:06Z",
+  "run": "https://github.com/DiluxOne/diluxone-test/actions/runs/48666850930"
+}
