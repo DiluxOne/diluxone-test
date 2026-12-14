@@ -1,0 +1,16 @@
+{
+  "kind": "lane-decision",
+  "issue": 7330,
+  "lane": "org-sync",
+  "decided_by": "policy",
+  "decided": "policy",
+  "rule": "policy/autonomy.yml#lanes.org-sync",
+  "policy": "DiluxOne/.github@82e406ce9971a5e22f1d7e3c6391744e6599570c",
+  "at": "2026-12-14T11:37:10Z",
+  "run": "https://github.com/DiluxOne/diluxone-test/actions/runs/49277298409",
+  "evidence": {
+    "label": "lane:org-sync",
+    "labelled_by": "soydiloreto",
+    "verdict": "accept"
+  }
+}
