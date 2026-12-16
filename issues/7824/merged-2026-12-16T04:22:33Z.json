@@ -1,0 +1,34 @@
+{
+  "kind": "merge-receipt",
+  "issue": 7824,
+  "at": "2026-12-16T04:22:33Z",
+  "prd_sha256": "59165c2ce1e6dde0c5d09fbc36ba53fc4d8155b64a1b1862b47fa74e8c39fdd6",
+  "prd_matches_seal": true,
+  "spec_sha256": "27670a612018df9cc824d90e626c092252841bbc3107976aee356ce85a33a7c4",
+  "accepted_by": "pablodiloreto",
+  "pull_request": 7855,
+  "head_commit": "802e46f70154735579635d0c016c8edc50f7d2e2",
+  "merge_commit": "1d040810f713b64971f2878534abaf3935a0c45d",
+  "merged_by": "policy",
+  "lane": null,
+  "lane_rule": null,
+  "lane_policy": null,
+  "accepted_at": null,
+  "merged_rule": "policy/autonomy.yml#lanes.human-issue.merge",
+  "merged_policy": "DiluxOne/.github@5c4ebb182352b51498e79f8ff9036ac37d517a9d",
+  "review": {
+    "risk": "low",
+    "complexity": "low",
+    "type": "fix"
+  },
+  "checks": {
+    "pending": 3,
+    "failure": 2,
+    "skipped": 18,
+    "success": 11
+  },
+  "criteria": [
+    "C1"
+  ],
+  "policy": "DiluxOne/.github@5c4ebb182352"
+}
