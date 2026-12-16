@@ -1,0 +1,9 @@
+{
+  "kind": "prd-seal",
+  "issue": 8216,
+  "prd_sha256": "e726cd296833d8bdd6d9a2899442fc58aec12faeda18377464462b9893b5e6b1",
+  "prd": "### Problem\n\nThe report in #8203 describes a defect, and the reproduction confirmed it: a fixed test written from the report fails on the default branch at `dc68c5ad6e9277a37a3f25b29652f2d2c46d4af6` (https://github.com/DiluxOne/diluxone-test/actions/runs/49807252524).\n\nReproduction test: `tests/repro/test_issue_8203.py`, SHA-256 `7c286be26083b4a1287a347d65319f0c80d449e8a4610fb63c27796e352fdaa4`, on the branch `test/repro-issue-8203`.\n\nReproduction way: `fixed`, run by scripts/repro-run.sh as `{\"junit\":\"build/repro-8203.xml\",\"minutes\":5,\"run\":\"python3 tests/repro/test_issue_8203.py\",\"test\":\"tests/repro/test_issue_8203.py\"}`.\n\nThe test is the specification: it asserts what the report expected. It was written from an outsider's text, so it runs only the way it was written, in the reproduction's sandbox (scripts/repro-run.sh: the way's setup before the test is in the tree, then the test alone as a user of its own, with no environment, no secrets and no network but the machine's), never in the autopilot's working tree.\n\n### Scope\n\n- Fix the defect the reproduction test exercises, in the code it exercises.\n- Add the reproduction test to the default branch, exactly as written.\n\n### Out of scope\n\n- Changing, moving, skipping or deleting the reproduction test: it is the evidence, and gate G7 checks its SHA-256.\n- Any other behaviour the report mentions that the test does not exercise: a new issue.\n\n### Acceptance criteria\n\n- C1: Given the reproduction test tests/repro/test_issue_8203.py exactly as written, when it runs on the fix, then it passes, where it failed on dc68c5ad6e92.\n\n### Criticality\n\nNormal",
+  "accepted_by": "policy (lane bugfix-reproduced)",
+  "at": "2026-12-16T13:27:56Z",
+  "policy": "DiluxOne/.github@85c8989c7e06"
+}
