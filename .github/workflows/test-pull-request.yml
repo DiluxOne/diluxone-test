@@ -42,6 +42,18 @@ jobs:
       actions: read # the run that opened a lane's issue (policy/autonomy.yml)
     uses: DiluxOne/.github/.github/workflows/conventions.yml@v7-next
 
+  # The "Test first" check (#734, test-first.yml): a `fix` or `feat` pull
+  # request carries a test that fails at its base and passes at its head,
+  # where its declaration (`test-first:`, its kind's pack) says tests are.
+  # On a fork's too: its tests run on GitHub's fresh runner, sandboxed, with
+  # no secret. An edit runs it again only when it changes the title (the
+  # type).
+  test-first:
+    if: github.event_name == 'pull_request' && github.event.action != 'dequeued' && github.repository != 'DiluxOne/.github' && (github.event.action != 'edited' || github.event.changes.title)
+    permissions:
+      contents: read
+    uses: DiluxOne/.github/.github/workflows/test-first.yml@v7-next
+
   # The issues it closes go to its author, when a member of the
   # organisation (#73); on open, reopen, ready and a changed description.
   assignee:
@@ -68,7 +80,9 @@ jobs:
     # order: the conventions gate passes first, so no review is paid for a
     # pull request it refuses.
     needs: [conventions]
-    if: github.event_name == 'pull_request' && github.event.action != 'dequeued' && github.repository != 'DiluxOne/.github'
+    # #820: not when an autopilot pull request is marked ready: the push
+    # that follows, with the ready commit, starts the one review.
+    if: github.event_name == 'pull_request' && github.event.action != 'dequeued' && github.repository != 'DiluxOne/.github' && !(github.event.action == 'ready_for_review' && contains(github.event.pull_request.labels.*.name, 'autopilot') && github.event.pull_request.user.login == vars.DX_BOT_LOGIN)
     permissions:
       contents: read
       pull-requests: write
@@ -81,13 +95,16 @@ jobs:
     secrets: inherit
 
   auto-merge:
-    needs: review
+    # order: after the "Test first" check too (#842), whose verdict at the
+    # head G7 reads for a criterion's test.
+    needs: [review, test-first]
     if: always() && github.event_name == 'pull_request' && github.repository != 'DiluxOne/.github' && needs.review.result != 'skipped'
     # Its `repro` job reads the lane issue a reproduced bug's fix closes (#397).
     permissions:
       contents: read
       issues: read
       pull-requests: read
+      checks: read # the head's check runs, for G7 (#842)
     uses: DiluxOne/.github/.github/workflows/auto-merge.yml@v7-next
     with:
       risk: ${{ needs.review.outputs.risk }}
