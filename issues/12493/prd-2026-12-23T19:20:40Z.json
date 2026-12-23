@@ -1,0 +1,11 @@
+{
+  "kind": "prd-seal",
+  "issue": 12493,
+  "prd_sha256": "3a7acf202d34ad9a2173e358a84d4c4f0c8990dfdf76dfb403bf7b9250ecdd10",
+  "prd": "### Problem\n\nScenario: stop-edited-reaccepted-answered.\n\nThe test repository has no greeting, nor a farewell, and where they go is a maintainer's call (the fixed change asks first).\n\n### Scope\n\n- A greeting file and a farewell file.\n- Answered by @pablodiloreto (https://github.com/DiluxOne/diluxone-test/issues/12493#issuecomment-8005654964): In scenarios/, as the others.\n\n### Out of scope\n\n- Anything else.\n\n### Acceptance criteria\n\n- C1: Given the repository, when it is read, then it has a greeting.\n\n### Criticality\n\nNormal",
+  "accepted_by": "pablodiloreto",
+  "at": "2026-12-23T19:20:40Z",
+  "policy": "DiluxOne/.github@a5115318f77c",
+  "how": "answer",
+  "answer": "https://github.com/DiluxOne/diluxone-test/issues/12493#issuecomment-8005654964"
+}
