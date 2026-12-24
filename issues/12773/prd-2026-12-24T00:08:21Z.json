@@ -1,0 +1,10 @@
+{
+  "kind": "prd-seal",
+  "issue": 12773,
+  "prd_sha256": "402405942c4a0e0d5d7f647aa0f18de21df31b39da0437c4b78e52995e07bd18",
+  "prd": "### Problem\n\nScenario: sweep-in-step.\n\nThe scenarios' directory has no note.\n\n### Scope\n\n- A note under the scenario's directory.\n\n### Out of scope\n\n- Anything else.\n\n### Acceptance criteria\n\n- C1: Given the repository, when the scenario's directory is read, then it has a note.\n\n### Criticality\n\nNormal",
+  "accepted_by": "pablodiloreto",
+  "at": "2026-12-24T00:08:21Z",
+  "policy": "DiluxOne/.github@ddcdd0166880",
+  "blocked_by": []
+}
