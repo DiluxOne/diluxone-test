@@ -1,0 +1,10 @@
+{
+  "kind": "prd-seal",
+  "issue": 13585,
+  "prd_sha256": "1df8dc033bd615a5fd28773195657158877ed80eaa7cd63d992bdabec664fb90",
+  "prd": "### Problem\n\nScenario: low-risk-merges.\n\nThe scenarios' directory has no note.\n\n### Scope\n\n- A note under the scenario's directory.\n\n### Out of scope\n\n- Anything else.\n\n### Acceptance criteria\n\n- C1: Given the repository, when the scenario's directory is read, then it has a note.\n\n### Criticality\n\nNormal",
+  "accepted_by": "pablodiloreto",
+  "at": "2026-12-24T22:37:18Z",
+  "policy": "DiluxOne/.github@e87212ef8cf8",
+  "blocked_by": []
+}
