@@ -1,0 +1,10 @@
+{
+  "kind": "prd-seal",
+  "issue": 14614,
+  "prd_sha256": "c16da2469657a33ad39c0586927600ed47d7e2d836feca53063a06b9f797c8fa",
+  "prd": "### Problem\n\nScenario: sweep-in-step.\n\nThe test repository has no greeting.\n\n### Scope\n\n- A greeting file.\n\n### Out of scope\n\n- Anything else.\n\n### Acceptance criteria\n\n- C1: Given the repository, when it is read, then it has a greeting.\n\n### Criticality\n\nNormal",
+  "accepted_by": "pablodiloreto",
+  "at": "2026-12-25T22:21:13Z",
+  "policy": "DiluxOne/.github@a39275a09d22",
+  "blocked_by": []
+}
