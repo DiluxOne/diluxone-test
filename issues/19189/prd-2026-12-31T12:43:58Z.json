@@ -1,0 +1,11 @@
+{
+  "kind": "prd-seal",
+  "issue": 19189,
+  "prd_sha256": "7776ed320fb317d0e0acfbb26bb90f50dd741b59001b16f0a1ef6ca54d7368d3",
+  "prd": "### Problem\n\nScenario: stop-answered.\n\nThe test repository has no greeting, and where it goes is a maintainer's call (the fixed change asks first).\n\n### Scope\n\n- A greeting file.\n- Answered by @pablodiloreto (https://github.com/DiluxOne/diluxone-test/issues/19189#issuecomment-8254309429): In scenarios/, as the others.\n\n### Out of scope\n\n- Anything else.\n\n### Acceptance criteria\n\n- C1: Given the repository, when it is read, then it has a greeting.\n\n### Criticality\n\nNormal",
+  "accepted_by": "pablodiloreto",
+  "at": "2026-12-31T12:43:58Z",
+  "policy": "DiluxOne/.github@c97fc65a0026",
+  "how": "answer",
+  "answer": "https://github.com/DiluxOne/diluxone-test/issues/19189#issuecomment-8254309429"
+}
