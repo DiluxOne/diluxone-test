@@ -1,0 +1,16 @@
+{
+  "kind": "lane-decision",
+  "issue": 20005,
+  "lane": "bugfix-reproduced",
+  "decided_by": "policy",
+  "decided": "policy",
+  "rule": "policy/autonomy.yml#lanes.bugfix-reproduced",
+  "policy": "DiluxOne/.github@f86a4937386a",
+  "at": "2027-01-01T19:02:39Z",
+  "run": "https://github.com/DiluxOne/diluxone-test/actions/runs/53184479099",
+  "evidence": {
+    "why": "accepted by policy: lane bugfix-reproduced, opened by run 53184479099",
+    "report": 19995,
+    "run": "https://github.com/DiluxOne/diluxone-test/actions/runs/53184479099"
+  }
+}
